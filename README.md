@@ -1,52 +1,78 @@
-<div align="center">
-  <h1>Hi 👋, I'm 1904truong</h1>
-  <h3>Full Stack Developer • AI Enthusiast</h3>
-  <p>I build educational platforms and practical AI tools to improve learning and productivity.</p>
+<a href="https://github.com/1904truong"><img src="assets/banner.svg" width="100%" alt="1904truong - Full Stack Developer, AI Enthusiast" /></a>
 
-  <p>
-    <a href="https://github.com/1904truong" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/GitHub-1904truong-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile badge" />
-    </a>
-    <a href="mailto:156321371+1904truong@users.noreply.github.com" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail contact badge" />
-    </a>
-    <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" />
-    </a>
-  </p>
-</div>
+## 🎯 About Me
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+```js
+const truong = {
+  role: "Full Stack Developer",
+  interests: ["AI", "EdTech"],
+
+  building: [
+    "Educational platforms",
+    "Practical AI tools",
+  ],
+
+  exploring: [
+    "AI automation",
+    "DevOps practices",
+  ],
+
+  tech: {
+    frontend: ["React", "Next.js", "Tailwind"],
+    backend: ["Node.js", "Laravel", "Spring"],
+    database: ["MySQL", "PostgreSQL", "MongoDB"],
+    devops: ["Docker", "GitHub Actions"],
+  },
+};
+```
+
+<img src="assets/quote.svg" width="100%" alt="Developer quote of the day" />
+
+</td>
+<td width="44%" align="center">
+<img src="assets/scene.svg" width="100%" alt="Coding at night by a rainy window" />
+</td>
+</tr>
+</table>
+
+## 📬 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/1904truong"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="24" /></a>
+  <a href="https://github.com/1904truong?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0A66C2?style=for-the-badge&logo=gitbook&logoColor=white" alt="Repositories" height="24" /></a>
+  <a href="https://github.com/1904truong/1904truong/issues/new"><img src="https://img.shields.io/badge/Send%20me%20a%20message-D14836?style=for-the-badge&logo=googlemessages&logoColor=white" alt="Send me a message" height="24" /></a>
+</p>
+
+<!-- Add your own: replace YOUR_NAME / YOUR_EMAIL, then move the line into the block above.
+  <a href="https://www.linkedin.com/in/YOUR_NAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>
+  <a href="https://www.facebook.com/YOUR_NAME"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="24" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="24" /></a>
+-->
 
 ## 🛠️ Tech Stack
 
-### Frontend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&perline=8" alt="Frontend tech stack icons" height="40" />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,php,python,java,laravel,spring,mysql,postgres,mongodb,redis,docker,githubactions,git,linux,nginx,postman,figma,vscode,idea&perline=14" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap, Node.js, PHP, Python, Java, Laravel, Spring, MySQL, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Git, Linux, Nginx, Postman, Figma, VS Code, IntelliJ IDEA" /></a>
 </p>
 
-### Backend & Database
+## 📊 GitHub Analytics
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,php,python,java,laravel,spring,mysql,postgres,mongodb,redis&perline=10" alt="Backend and database tech stack icons" height="40" />
+  <a href="https://github.com/1904truong"><img src="assets/details.svg" width="99%" alt="Contribution summary" /></a>
+  <a href="https://github.com/1904truong?tab=repositories"><img src="assets/langs-repo.svg" width="49%" alt="Top languages by repository" /></a>
+  <a href="https://github.com/search?q=author%3A1904truong&type=commits"><img src="assets/hours.svg" width="49%" alt="Commits by hour" /></a>
+  <a href="https://github.com/search?q=author%3A1904truong&type=pullrequests"><img src="assets/stats.svg" width="49%" alt="GitHub stats" /></a>
+  <a href="https://github.com/search?q=author%3A1904truong&type=commits"><img src="assets/langs-commit.svg" width="49%" alt="Top languages by commit" /></a>
 </p>
 
-### DevOps & Tools
+## 🏆 GitHub Trophies
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,nginx,postman&perline=6" alt="DevOps and tools tech stack icons" height="40" />
-</p>
-
-### Design & Development Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,vscode,idea&perline=3" alt="Design and development tools icons" height="40" />
-</p>
-
-## 📊 GitHub Statistics
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=1904truong&show_icons=true&theme=tokyonight&rank_icon=github" alt="GitHub stats for 1904truong" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=1904truong&theme=tokyonight" alt="GitHub contribution streak for 1904truong" height="170" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1904truong&layout=compact&theme=tokyonight" alt="Top languages used by 1904truong" height="170" />
+  <a href="https://github.com/1904truong?tab=achievements"><img src="assets/trophies.svg" width="99%" alt="GitHub trophies" /></a>
 </p>
 
 ## 🚀 Featured Projects
@@ -57,18 +83,3 @@
 | [elearning-php-main](https://github.com/1904truong/elearning-php-main) | PHP-based e-learning platform for courses and training management. |
 | [web-tieu-luan-travel](https://github.com/1904truong/web-tieu-luan-travel) | Travel website project focused on user-friendly browsing experiences. |
 | [crm](https://github.com/1904truong/crm) | CRM system for customer lifecycle and business process management. |
-
-## 🧑‍💻 Activity & Work
-
-- 💻 Full-stack web development for real-world products.
-- 🎓 Building educational platforms that support teaching and learning.
-- 🤖 Exploring AI tools and automation for practical workflows.
-- ⚙️ Improving deployment quality through DevOps practices.
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1904truong&theme=tokyo-night" alt="Contribution graph of 1904truong" />
-
-## 💬 Random Developer Quote
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
